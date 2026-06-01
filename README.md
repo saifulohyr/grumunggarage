@@ -40,4 +40,4 @@ Website ini didesain dengan konsep **Premium Dark Mode** yang maskulin dan bernu
 3. Anda siap melihat dan menguji interaktivitas website.
 
 ---
-*Redesign by **Faiz**.*
+*Redesign by **SaifulohYR**.*
